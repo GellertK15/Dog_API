@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35913.81 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Dog_API", "Dog_API\Dog_API.csproj", "{3A35657E-237F-4F2C-98F9-EDCA8788589A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{3A35657E-237F-4F2C-98F9-EDCA8788589A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3A35657E-237F-4F2C-98F9-EDCA8788589A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3A35657E-237F-4F2C-98F9-EDCA8788589A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3A35657E-237F-4F2C-98F9-EDCA8788589A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {189AC45B-7A4B-464A-B6EF-E0FD3D59F86B}
+	EndGlobalSection
+EndGlobal
